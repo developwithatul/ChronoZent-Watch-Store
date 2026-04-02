@@ -7,6 +7,8 @@ const BannerHome = () => {
         <div className={bannerHomeStyles.navbarWrapper}>
             <Navbar />  
         </div>
+        {/* bg video here */}
+        <div className={bannerHomeStyles.videoContainer}></div>
     </div>
   )
 }
